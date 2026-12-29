@@ -6,17 +6,15 @@ public:
         for (int i = 0; i <= amount; i++) {
             if (i % coins[0] == 0)
                 dp[0][i] = 1;
-            else
-                dp[0][i] = 0;
         }
-        for (int index = 1; index < n; index++) {
-            for (int money = 0; money <= amount; money++) {
-                unsigned int nottake = dp[index - 1][money];
-                unsigned int take = 0;
-                if (money >= coins[index]) {
-                    take = dp[index][money - coins[index]];
+        for (int i = 1; i < n; i++) {
+            for (int j = 0; j <= amount; j++) {
+                unsigned int notpick = dp[i - 1][j];
+                unsigned int pick = 0;
+                if (j >= coins[i]) {
+                    pick = dp[i][j - coins[i]];
                 }
-                dp[index][money] = take + nottake;
+                dp[i][j] = pick + notpick;
             }
         }
         return dp[n - 1][amount];
