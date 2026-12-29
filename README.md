@@ -315,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/idivyanshsn/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/idivyanshsn/Leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/idivyanshsn/Leetcode/tree/master/0213-house-robber-ii) |
+| [0279-perfect-squares](https://github.com/idivyanshsn/Leetcode/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/idivyanshsn/Leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/idivyanshsn/Leetcode/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0312-burst-balloons](https://github.com/idivyanshsn/Leetcode/tree/master/0312-burst-balloons) |
@@ -367,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/idivyanshsn/Leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/idivyanshsn/Leetcode/tree/master/0210-course-schedule-ii) |
 | [0226-invert-binary-tree](https://github.com/idivyanshsn/Leetcode/tree/master/0226-invert-binary-tree) |
+| [0279-perfect-squares](https://github.com/idivyanshsn/Leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/idivyanshsn/Leetcode/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/idivyanshsn/Leetcode/tree/master/0417-pacific-atlantic-water-flow) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/idivyanshsn/Leetcode/tree/master/0530-minimum-absolute-difference-in-bst) |
@@ -607,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/idivyanshsn/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/idivyanshsn/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/idivyanshsn/Leetcode/tree/master/0231-power-of-two) |
+| [0279-perfect-squares](https://github.com/idivyanshsn/Leetcode/tree/master/0279-perfect-squares) |
 | [0368-largest-divisible-subset](https://github.com/idivyanshsn/Leetcode/tree/master/0368-largest-divisible-subset) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/idivyanshsn/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/idivyanshsn/Leetcode/tree/master/0507-perfect-number) |
@@ -950,6 +953,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/idivyanshsn/Leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/idivyanshsn/Leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/idivyanshsn/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/idivyanshsn/Leetcode/tree/master/0474-ones-and-zeroes) |
@@ -963,5 +967,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Complete Knapsack
 |  |
 | ------- |
+| [0279-perfect-squares](https://github.com/idivyanshsn/Leetcode/tree/master/0279-perfect-squares) |
 | [0322-coin-change](https://github.com/idivyanshsn/Leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
