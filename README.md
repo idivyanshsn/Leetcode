@@ -950,6 +950,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Knapsack Problem
 |  |
 | ------- |
+| [0322-coin-change](https://github.com/idivyanshsn/Leetcode/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/idivyanshsn/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/idivyanshsn/Leetcode/tree/master/0474-ones-and-zeroes) |
 | [1049-last-stone-weight-ii](https://github.com/idivyanshsn/Leetcode/tree/master/1049-last-stone-weight-ii) |
@@ -959,4 +960,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/idivyanshsn/Leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0474-ones-and-zeroes](https://github.com/idivyanshsn/Leetcode/tree/master/0474-ones-and-zeroes) |
 | [1049-last-stone-weight-ii](https://github.com/idivyanshsn/Leetcode/tree/master/1049-last-stone-weight-ii) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/idivyanshsn/Leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
